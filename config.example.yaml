@@ -1,0 +1,13 @@
+database:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "your_password_here"
+  database: "test_db"
+  adapter: "mysql" # mysql 或 sqlite
+
+llm:
+  provider: "openai" # openai, qwen, gemini
+  api_key: "your_api_key_here"
+  base_url: "https://api.openai.com/v1" # Optional
+  model_name: "gpt-4"

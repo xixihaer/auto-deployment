@@ -1,0 +1,8 @@
+openai
+pymysql
+sqlalchemy
+pyyaml
+google-generativeai
+dashscope
+python-dotenv
+pandas

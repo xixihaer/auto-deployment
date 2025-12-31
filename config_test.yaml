@@ -1,0 +1,7 @@
+database:
+  adapter: "sqlite"
+  database: "test_db.sqlite"
+
+llm:
+  provider: "mock"
+  model_name: "test-model"
